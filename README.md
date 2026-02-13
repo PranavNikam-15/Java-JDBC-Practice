@@ -1,0 +1,1 @@
+## This repository contains my practice code for JDBC (Java Database Connectivity)
